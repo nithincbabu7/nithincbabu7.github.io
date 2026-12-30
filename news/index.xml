@@ -6,13 +6,20 @@
     <description>Recent content in News on Nithin C Babu</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://nithincbabu7.github.io/news/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Serving as reviewer for CVPR&#39;27.</title>
+      <link>https://nithincbabu7.github.io/news/cvpr27_review/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nithincbabu7.github.io/news/cvpr27_review/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Our paper on “Efficient Adaptation of AI-generated Video Quality Assessment with Quality Descriptions” got accepted to TMLR.</title>
-      <link>https://nithincbabu7.github.io/news/wacv27_dynamiceval/</link>
+      <link>https://nithincbabu7.github.io/news/tmlr26_descq-adapter/</link>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://nithincbabu7.github.io/news/wacv27_dynamiceval/</guid>
+      <guid>https://nithincbabu7.github.io/news/tmlr26_descq-adapter/</guid>
       <description></description>
     </item>
     <item>

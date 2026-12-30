@@ -6,13 +6,20 @@
     <description>Recent content in Nithin C Babu - Homepage on Nithin C Babu</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://nithincbabu7.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Serving as reviewer for CVPR&#39;27.</title>
+      <link>https://nithincbabu7.github.io/news/cvpr27_review/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nithincbabu7.github.io/news/cvpr27_review/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Our paper on “Efficient Adaptation of AI-generated Video Quality Assessment with Quality Descriptions” got accepted to TMLR.</title>
-      <link>https://nithincbabu7.github.io/news/wacv27_dynamiceval/</link>
+      <link>https://nithincbabu7.github.io/news/tmlr26_descq-adapter/</link>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://nithincbabu7.github.io/news/wacv27_dynamiceval/</guid>
+      <guid>https://nithincbabu7.github.io/news/tmlr26_descq-adapter/</guid>
       <description></description>
     </item>
     <item>
@@ -160,7 +167,7 @@
       <link>https://nithincbabu7.github.io/publications/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nithincbabu7.github.io/publications/</guid>
-      <description>Erfan Naseri Taheri*, Nithin C Babu*, Karimulla Shaik, and Rajiv Soundararajan. &amp;ldquo;Attention-Guided Localization for Fine-grained AI-Generated Image Quality Assessment.&amp;rdquo; Manuscript, 2027&#xA;Nithin C. Babu, Aniruddha Mahapatra, Harsh Rangwani, Kuldeep Kulkarni, and Rajiv Soundararajan. &amp;ldquo;Efficient Adaptation of AI-generated Video Quality Assessment with Quality Descriptions.&amp;rdquo; Accepted in Transactions on Machine Learning Research (TMLR), 2026&#xA;Nithin C. Babu, Aniruddha Mahapatra, Harsh Rangwani, Rajiv Soundararajan, and Kuldeep Kulkarni. &amp;ldquo;A Closer Look at Evaluation of Text-to-Video Models Under Camera Motion.</description>
+      <description>Erfan Naseri Taheri*, Nithin C Babu*, Karimulla Shaik, and Rajiv Soundararajan. &amp;ldquo;Attention-Guided Localization for Fine-grained AI-Generated Image Quality Assessment.&amp;rdquo; Manuscript, 2027&#xA;Nithin C. Babu, Aniruddha Mahapatra, Harsh Rangwani, Kuldeep Kulkarni, and Rajiv Soundararajan. &amp;ldquo;Efficient Adaptation of AI-generated Video Quality Assessment with Quality Descriptions.&amp;rdquo; Transactions on Machine Learning Research (TMLR), 2026 (paper)&#xD;(project page)&#xD;Nithin C. Babu, Aniruddha Mahapatra, Harsh Rangwani, Rajiv Soundararajan, and Kuldeep Kulkarni. &amp;ldquo;A Closer Look at Evaluation of Text-to-Video Models Under Camera Motion.</description>
     </item>
     <item>
       <title>Research</title>
